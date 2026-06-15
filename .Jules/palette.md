@@ -1,0 +1,3 @@
+## 2025-02-28 - Unread badges require context suppression and parent aggregation
+**Learning:** Visual badge components inside standard buttons (such as unread counts in notification bells) must have `aria-hidden="true"` set on the badge element. This prevents screen readers from announcing numbers redundantly or out of context. Instead, provide a single, descriptive `aria-label` on the parent button summarizing the full state (e.g., "Notifications (3 unread)").
+**Action:** When adding or reviewing visual badges inside buttons or icons, always suppress the child badge and summarize the full component state on the parent element's `aria-label`.
