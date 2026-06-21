@@ -1,0 +1,3 @@
+## 2024-05-18 - Handling Visual Badges in Action Buttons
+**Learning:** When standard buttons (like a Notification Bell) include a visual badge (such as an unread count), screen readers often announce both the button's content and the badge's content inconsistently, leading to redundancy or lack of context.
+**Action:** Instead of relying on the badge to convey the unread count text to screen readers, provide a single, comprehensive dynamic `aria-label` on the parent button (e.g., "Notifications (3 unread)"). Then, set `aria-hidden="true"` on the badge element itself and the child icon to prevent them from being announced redundantly. This approach centralizes the context into one distinct phrase.
