@@ -1,0 +1,3 @@
+## 2026-06-22 - Notification Bell Visual Badge Accessibility
+**Learning:** When adding notification count badges visually to a button (like a bell icon), screen readers can read the numbers out of context, confusing the user. It is a best practice to set `aria-hidden="true"` on the internal visual badge and use a dynamic `aria-label` on the parent interactive element (e.g. `aria-label="Notifications (3 unread)"`) to concisely summarize the complete state.
+**Action:** Use this `aria-hidden` on visual counters pattern and descriptive parent label strategy consistently across components with complex visual states to provide a clean and informative screen reader experience.
