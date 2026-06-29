@@ -1,0 +1,3 @@
+## 2026-06-29 - Notification Bell Accessibility
+**Learning:** Visual badges inside buttons (like unread counts) are announced out of context by screen readers if left visible, creating redundant or confusing audio clutter. The focus-visible classes `focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring` are the required standard for keyboard navigation styling in this project's design system.
+**Action:** Always add `aria-hidden="true"` to visual count badges and instead set a comprehensive `aria-label` on the parent button. Ensure all interactive UI elements receive the standardized `focus-visible` utility classes for clear keyboard focus indicators.
