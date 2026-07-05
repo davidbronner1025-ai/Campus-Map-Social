@@ -1,0 +1,3 @@
+## 2024-07-05 - Visual Badges and Screen Reader Redundancy
+**Learning:** Visual badge components (such as unread counts in notification bells) inside standard buttons cause screen readers to announce the numbers redundantly or out of context.
+**Action:** Always set `aria-hidden="true"` on the badge element to hide it from assistive technologies. Instead, provide a single, descriptive `aria-label` on the parent button summarizing the full state (e.g., "Notifications (3 unread)").
