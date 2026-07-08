@@ -1,0 +1,3 @@
+## 2025-07-08 - Accessible Notification Badges
+**Learning:** Visual badge components inside standard buttons (such as unread counts in notification bells) need to have `aria-hidden="true"` set on the badge element to prevent screen readers from reading numbers out of context, while providing a single descriptive `aria-label` on the parent button summarizing the full state.
+**Action:** Always add `aria-hidden="true"` to visual status badges or unread counts, and use `aria-label` on the parent button instead of letting the screen reader try to parse nested badges directly.
